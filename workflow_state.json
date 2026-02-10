@@ -1,0 +1,9 @@
+{
+  "agents": [
+    {
+      "name": "Notion Reader Agent",
+      "agent_id": "698b75169146b00259eb7f7d",
+      "type": "single"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "agent_name": "Notion Reader Agent",
+  "agent_id": "698b75169146b00259eb7f7d",
+  "test_message": "Fetch all my Notion pages with their titles, metadata, and content",
+  "expected_purpose": "Retrieves Notion pages with titles, metadata, and content for dashboard display",
+  "timestamp": "2026-02-10T18:13:48.961220",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "error",
+    "result": {
+      "summary": "No connected Notion account was found. Please connect your Notion workspace to proceed.",
+      "data": {
+        "total_pages": 0,
+        "workspace": ""
+      },
+      "items": []
+    },
+    "metadata": {
+      "agent_name": "Notion Reader Agent",
+      "timestamp": "2024-06-13T19:48:03Z"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"error\",\n  \"result\": {\n    \"summary\": \"No connected Notion account was found. Please connect your Notion workspace to proceed.\",\n    \"data\": {\n      \"total_pages\": 0,\n      \"workspace\": \"\"\n    },\n    \"items\": []\n  },\n  \"metadata\": {\n    \"agent_name\": \"Notion Reader Agent\",\n    \"timestamp\": \"2024-06-13T19:48:03Z\"\n  }\n}"
+}
